@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/
+outputs/
+*.pt
+*.pth
+.idea/
+.vscode/
+.DS_Store
+
+smoke_outputs/
